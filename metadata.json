@@ -1,0 +1,8 @@
+{
+  "name": "HalalGuard AI",
+  "description": "A multimodal AI system that analyzes food products to determine Halal status and health impact using the Gemini API.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
